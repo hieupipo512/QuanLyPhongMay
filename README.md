@@ -1,4 +1,5 @@
 #PHẦN MỀM QUẢN LÝ PHÒNG MÁY
+
 1. GIỚI THIỆU DỰ ÁN
 Phần Mềm Quản Lý Phòng Máy là ứng dụng desktop được xây dựng bằng Java nhằm hỗ trợ quản lý hoạt động của phòng máy, thường dùng tại quán net hoặc phòng máy tính. Ứng dụng giúp nhân viên theo dõi tình trạng máy, ghi nhận thời gian khách sử dụng, tính tiền, quản lý dịch vụ và tra cứu doanh thu.
 
