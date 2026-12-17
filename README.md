@@ -129,7 +129,7 @@ HoaDon: thông tin thanh toán và tổng tiền.
 | Thành viên | Nhiệm vụ chính | Các mục cần hoàn thiện |
 |---|---|---|
 | **Nguyễn Quốc Trung** | Quản lý máy tính và giao diện máy | Thiết kế màn hình danh sách máy; làm chức năng thêm, sửa, xóa và tìm kiếm máy; hiển thị cấu hình, đơn giá và trạng thái; xử lý trạng thái máy gồm Trống, Đang sử dụng và Bảo trì. |
-| **Phạm Trung Hiếu (tôi)** | Phiên sử dụng và tính tiền máy | Làm chức năng bắt đầu và kết thúc phiên; ghi nhận thời gian sử dụng; tính tiền máy theo thời lượng và đơn giá; kiểm tra điều kiện máy trước khi bắt đầu phiên; cập nhật trạng thái máy khi phiên thay đổi. |
+| **Phạm Trung Hiếu** | Phiên sử dụng và tính tiền máy | Làm chức năng bắt đầu và kết thúc phiên; ghi nhận thời gian sử dụng; tính tiền máy theo thời lượng và đơn giá; kiểm tra điều kiện máy trước khi bắt đầu phiên; cập nhật trạng thái máy khi phiên thay đổi. |
 | **Phạm Văn Đam** | Cơ sở dữ liệu và kết nối JDBC | Thiết kế cơ sở dữ liệu MySQL và các bảng; tạo khóa chính, khóa ngoại; cấu hình JDBC; xây dựng chức năng kết nối và thao tác dữ liệu; hỗ trợ tích hợp dữ liệu cho các chức năng của nhóm. |
 | **Trần Quốc Thuận** | Quản lý khách hàng và dịch vụ | Làm chức năng thêm, sửa, xóa và tìm kiếm khách hàng; quản lý danh sách đồ ăn, thức uống và giá bán; ghi nhận dịch vụ khách gọi; cập nhật số lượng tồn kho. |
 | **Lê Nguyễn Minh Trí** | Hóa đơn, thống kê và kiểm tra | Thiết kế màn hình hóa đơn; tính tổng tiền máy và dịch vụ; làm chức năng tra cứu hóa đơn và thống kê doanh thu; kiểm tra các chức năng đã tích hợp và ghi nhận lỗi cần sửa. |
